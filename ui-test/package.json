@@ -1,0 +1,8 @@
+{
+  "name": "ui-automation-testing",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "puppeteer": "^22.10.0"
+  }
+}
